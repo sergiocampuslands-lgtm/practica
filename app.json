@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Diario IA",
+    "slug": "diario-ia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./src/assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6C63FF"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.diarioia.app",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Diario IA uses Face ID to protect your private journal entries.",
+        "NSBiometricUsageDescription": "Diario IA uses biometric authentication to protect your privacy."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/adaptive-icon.png",
+        "backgroundColor": "#6C63FF"
+      },
+      "package": "com.diarioia.app",
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ]
+    },
+    "web": {
+      "favicon": "./src/assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-local-authentication",
+      "expo-secure-store"
+    ],
+    "scheme": "diario-ia",
+    "extra": {
+      "eas": {
+        "projectId": "diario-ia-project"
+      }
+    }
+  }
+}
